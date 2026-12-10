@@ -72,7 +72,7 @@ body {
   width: 160px; /*画像サイズ指定*/
   margin: 0;
   padding: 0;
-  overflow: hidden;
+  
   position: relative;
 }
 .flex .text {
@@ -145,6 +145,9 @@ max-width: 600px;
  padding: 20px 0 0 0;
 }
 
+.footer .menu img {
+ width: 150px;
+}
 
 
 
@@ -231,5 +234,29 @@ max-width: 600px;
 .manga_other img {
   width: 100px;
 }
+
+.section img {
+  width: 160px;
+  padding: 0;
+}
+
+.footer .menu li {
+    margin: 0;
+    padding: 0 10px;
+}
+
+.footer .menu img {
+ width: 100px;
+}
+
+.manga_other {
+  margin: 20px;
+  text-align: left;
+}
+
+.manga_other img {
+  width: 100px;
+}
+
 
 }
